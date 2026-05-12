@@ -1,13 +1,15 @@
 :root {
-  --bg: #f4ede4;
-  --surface: rgba(255, 250, 244, 0.74);
-  --surface-strong: #fffaf4;
-  --text: #2f241d;
-  --muted: #685348;
-  --accent: #9d5c39;
-  --accent-dark: #64361d;
-  --line: rgba(47, 36, 29, 0.12);
-  --shadow: 0 24px 60px rgba(68, 40, 19, 0.12);
+  --bg: #ffedce;
+  --surface: rgba(255, 237, 206, 0.76);
+  --surface-strong: #fff6ea;
+  --text: #5f1d1d;
+  --muted: #8a4949;
+  --accent: #ff3737;
+  --accent-soft: #ff8383;
+  --accent-warm: #ffc193;
+  --accent-dark: #c62828;
+  --line: rgba(255, 55, 55, 0.14);
+  --shadow: 0 24px 60px rgba(255, 55, 55, 0.16);
   --container: 1120px;
 }
 
@@ -25,7 +27,7 @@ body {
   color: var(--text);
   background:
     radial-gradient(circle at top left, rgba(255, 255, 255, 0.7), transparent 30%),
-    linear-gradient(180deg, #efe4d5 0%, var(--bg) 55%, #efe7dd 100%);
+    linear-gradient(180deg, #fff6ea 0%, var(--bg) 45%, #ffc193 100%);
 }
 
 body.nav-open {
@@ -51,8 +53,8 @@ button {
   top: 0;
   z-index: 20;
   backdrop-filter: blur(18px);
-  background: rgba(244, 237, 228, 0.72);
-  border-bottom: 1px solid rgba(47, 36, 29, 0.08);
+  background: rgba(255, 237, 206, 0.8);
+  border-bottom: 1px solid rgba(255, 55, 55, 0.1);
 }
 
 .header-inner {
@@ -190,13 +192,13 @@ h2 {
 
 .button-primary {
   background: var(--accent);
-  color: #fffaf4;
+  color: #fff6ea;
   box-shadow: var(--shadow);
 }
 
 .button-secondary {
-  border: 1px solid rgba(47, 36, 29, 0.15);
-  background: rgba(255, 250, 244, 0.58);
+  border: 1px solid rgba(255, 55, 55, 0.18);
+  background: rgba(255, 193, 147, 0.35);
 }
 
 .hero-visual {
@@ -223,9 +225,9 @@ h2 {
 .visual-card-lg {
   inset: 0 3rem 4rem 0;
   background:
-    linear-gradient(180deg, rgba(55, 33, 18, 0.08), rgba(55, 33, 18, 0.48)),
-    radial-gradient(circle at top, rgba(255, 228, 197, 0.75), transparent 42%),
-    linear-gradient(140deg, #6f4b38, #b77b4c 52%, #ead2ad);
+    linear-gradient(180deg, rgba(95, 29, 29, 0.08), rgba(95, 29, 29, 0.42)),
+    radial-gradient(circle at top, rgba(255, 237, 206, 0.75), transparent 42%),
+    linear-gradient(140deg, #ff8383, #ff3737 52%, #ffc193);
 }
 
 .visual-card-sm {
@@ -234,8 +236,8 @@ h2 {
   width: 44%;
   height: 40%;
   background:
-    linear-gradient(180deg, rgba(55, 33, 18, 0.08), rgba(55, 33, 18, 0.4)),
-    linear-gradient(145deg, #b78356, #f0dfc9);
+    linear-gradient(180deg, rgba(95, 29, 29, 0.08), rgba(95, 29, 29, 0.32)),
+    linear-gradient(145deg, #ff3737, #ffc193);
 }
 
 .visual-badge {
@@ -244,8 +246,8 @@ h2 {
   bottom: 1rem;
   padding: 1rem 1.2rem;
   border-radius: 20px;
-  background: rgba(255, 250, 244, 0.82);
-  border: 1px solid rgba(255, 250, 244, 0.85);
+  background: rgba(255, 246, 234, 0.9);
+  border: 1px solid rgba(255, 193, 147, 0.8);
   box-shadow: var(--shadow);
 }
 
@@ -275,7 +277,7 @@ h2 {
   padding: 1rem 1.2rem;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: rgba(255, 250, 244, 0.5);
+  background: rgba(255, 193, 147, 0.22);
   text-align: center;
   color: var(--muted);
 }
@@ -307,8 +309,8 @@ h2 {
   padding: 1.6rem;
   border-radius: 28px;
   border: 1px solid var(--line);
-  background: rgba(255, 250, 244, 0.68);
-  box-shadow: 0 14px 40px rgba(68, 40, 19, 0.06);
+  background: rgba(255, 246, 234, 0.72);
+  box-shadow: 0 14px 40px rgba(255, 55, 55, 0.08);
 }
 
 .menu-card h3,
@@ -342,8 +344,8 @@ h2 {
 .about-photo-main {
   inset: 0 20% 12% 0;
   background:
-    linear-gradient(180deg, rgba(48, 28, 15, 0.06), rgba(48, 28, 15, 0.45)),
-    linear-gradient(135deg, #cfad8f, #7e543b);
+    linear-gradient(180deg, rgba(95, 29, 29, 0.06), rgba(95, 29, 29, 0.38)),
+    linear-gradient(135deg, #ffedce, #ff8383);
 }
 
 .about-photo-sub {
@@ -351,10 +353,10 @@ h2 {
   bottom: 0;
   width: 44%;
   height: 44%;
-  border: 10px solid rgba(255, 250, 244, 0.95);
+  border: 10px solid rgba(255, 246, 234, 0.95);
   background:
-    radial-gradient(circle at top, rgba(255, 234, 210, 0.7), transparent 38%),
-    linear-gradient(135deg, #70432d, #d8b18e);
+    radial-gradient(circle at top, rgba(255, 237, 206, 0.75), transparent 38%),
+    linear-gradient(135deg, #ff3737, #ffc193);
 }
 
 .text-link {
@@ -366,7 +368,7 @@ h2 {
 
 .site-footer {
   padding: 3rem 0 4rem;
-  border-top: 1px solid rgba(47, 36, 29, 0.08);
+  border-top: 1px solid rgba(255, 55, 55, 0.12);
 }
 
 .footer-grid {
@@ -401,7 +403,7 @@ h2 {
     gap: 1rem;
     padding: 1.25rem;
     border-radius: 24px;
-    background: rgba(255, 250, 244, 0.96);
+    background: rgba(255, 246, 234, 0.97);
     box-shadow: var(--shadow);
   }
 

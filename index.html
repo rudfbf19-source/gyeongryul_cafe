@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gyeongryul Cafe</title>
+    <meta
+      name="description"
+      content="도심 속에서 잠시 쉬어가는 한 잔. 직접 로스팅한 커피와 디저트가 있는 경률카페 랜딩페이지입니다."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#home">Gyeongryul Cafe</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="메뉴 열기"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" aria-label="주요 메뉴">
+          <a href="#menu">Menu</a>
+          <a href="#about">About</a>
+          <a href="#visit">Visit</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Urban Coffee Retreat</p>
+            <h1>오늘의 커피와 가장 편안한 자리</h1>
+            <p class="hero-text">
+              직접 로스팅한 커피와 따뜻한 디저트를 차분한 공간에서 즐겨보세요.
+              바쁜 하루 사이, 잠시 머무는 시간까지 좋은 기억이 되도록 준비했습니다.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#menu">메뉴 보기</a>
+              <a class="button button-secondary" href="#visit">오시는 길</a>
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="visual-card visual-card-lg">
+              <span>Fresh Roast</span>
+            </div>
+            <div class="visual-card visual-card-sm">
+              <span>Handmade Dessert</span>
+            </div>
+            <div class="visual-badge">
+              <strong>10:00 - 22:00</strong>
+              <span>매일 운영</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-strip">
+        <div class="container feature-strip-inner">
+          <p>시그니처 라떼</p>
+          <p>핸드드립 커피</p>
+          <p>수제 디저트</p>
+          <p>조용한 좌석</p>
+        </div>
+      </section>
+
+      <section class="section" id="menu">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Menu & Service</p>
+            <h2>대표 메뉴와 공간의 매력을 한눈에</h2>
+            <p>
+              처음 방문해도 고르기 편하도록, 가장 많이 찾는 메뉴와 공간 특징을
+              먼저 소개합니다.
+            </p>
+          </div>
+          <div class="menu-grid">
+            <article class="menu-card">
+              <h3>시그니처 라떼</h3>
+              <p>
+                부드러운 우유와 깊은 에스프레소가 균형 있게 어우러진 가장 인기
+                있는 한 잔.
+              </p>
+            </article>
+            <article class="menu-card">
+              <h3>핸드드립 커피</h3>
+              <p>
+                원두의 향과 산미를 천천히 즐길 수 있도록 주문 후 정성껏
+                내려드립니다.
+              </p>
+            </article>
+            <article class="menu-card">
+              <h3>수제 디저트</h3>
+              <p>
+                케이크와 구움과자를 매일 준비해 커피와 가장 잘 어울리는 조합을
+                만듭니다.
+              </p>
+            </article>
+            <article class="menu-card">
+              <h3>차분한 좌석</h3>
+              <p>
+                대화와 작업 모두 편안하도록 여유 있는 좌석과 따뜻한 분위기를
+                준비했습니다.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="container about-grid">
+          <div class="about-visual">
+            <div class="about-photo about-photo-main"></div>
+            <div class="about-photo about-photo-sub"></div>
+          </div>
+          <div class="about-copy">
+            <p class="eyebrow">About</p>
+            <h2>커피 한 잔이 쉬는 시간이 되는 공간</h2>
+            <p>
+              경률카페는 바쁜 일상 속에서도 잠깐 멈춰 숨을 고를 수 있는 장소를
+              만들고 싶다는 마음에서 시작했습니다.
+            </p>
+            <p>
+              은은한 조명, 우드톤의 따뜻한 질감, 부담 없는 음악까지. 오래 머물고
+              싶은 분위기와 정직한 커피 맛을 함께 전합니다.
+            </p>
+            <a class="text-link" href="#visit">방문 정보 확인하기</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="visit">
+      <div class="container footer-grid">
+        <div>
+          <p class="eyebrow">Visit</p>
+          <h2>Gyeongryul Cafe</h2>
+          <p>서울시 마포구 연남로 00길 12</p>
+        </div>
+        <div>
+          <h3>Hours</h3>
+          <p>매일 10:00 - 22:00</p>
+          <p>Last Order 21:30</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>Instagram @gyeongryul_cafe</p>
+          <p>02-000-0000</p>
+          <a class="text-link footer-link" href="#home">맨 위로 이동</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
